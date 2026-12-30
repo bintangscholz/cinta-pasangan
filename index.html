@@ -376,7 +376,7 @@ function render(){
   renderChips();
   var list = filtered();
   if(state.cat==="favorit" && favCount()===0 && !state.q){
-    noteEl.textContent = "Belum ada favorit. Ketuk ikon hati di kartu artikel untuk menyimpannya di sini selama halaman dibuka.";
+    noteEl.textContent = "Belum ada favorit. Ketuk ikon hati di kartu artikel.";
   } else {
     noteEl.textContent = "Menampilkan "+list.length+" dari "+ARTICLES.length+" artikel"+(state.q?(' untuk pencarian "'+state.q+'"'):"")+".";
   }
