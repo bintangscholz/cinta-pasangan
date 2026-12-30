@@ -155,6 +155,17 @@ dialog::backdrop{background:rgba(64,20,35,.55);backdrop-filter:blur(3px)}
   .hero{padding-top:22px}
   .panel{padding:20px}
   .dlg-head,.dlg-body{padding-left:20px;padding-right:20px}
+  /* toolbar ringkas dan stabil di HP: search tinggi tetap, chip satu baris geser samping,
+     jadi blok sticky tidak membesar dan tidak makan layar saat scroll */
+  html,body{overflow-x:clip}
+  .toolbar{padding:10px 0 8px;margin-top:12px;background:var(--bg)}
+  .search-row{flex-wrap:nowrap}
+  .search-box{flex:1 1 auto;width:100%;height:52px;padding:0 16px}
+  .search-box input{font-size:16px;min-height:48px;height:48px}
+  .chips{flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;margin-top:8px;padding-bottom:4px;max-width:100%;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .chips::-webkit-scrollbar{display:none}
+  .chip{flex:0 0 auto;min-height:38px;padding:6px 14px;white-space:nowrap}
+  .result-note{margin-top:4px;font-size:.85rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
