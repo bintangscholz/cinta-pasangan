@@ -1,0 +1,522 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Cinta Pasangan: tips kecantikan, perawatan, gaya, kencan hemat, komunikasi, dan ide hadiah untuk pasangan.">
+<link rel="icon" href="data:,">
+<title>Cinta Pasangan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fff8fa; --surface:#ffffff; --surface2:#fff0f4; --ink:#40232e; --muted:#8a5f6e;
+  --rose:#d94f70; --rose-dark:#b83255; --pink:#f7c8d3; --pink-soft:#fde7ed; --line:#f3d3dc;
+  --gold:#c98a3d; --shadow:0 14px 34px rgba(184,50,85,.12); --radius:20px;
+}
+@media (prefers-color-scheme: dark){
+  :root{--bg:#1d1016;--surface:#2a1821;--surface2:#341d29;--ink:#fbeef2;--muted:#d3a7b4;--rose:#f27d9b;--rose-dark:#f9a8bc;--pink:#6e3549;--pink-soft:#3a1f2b;--line:#4a2a39;--gold:#e2b06a;--shadow:0 14px 34px rgba(0,0,0,.4)}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Plus Jakarta Sans",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+button,input,select{font:inherit;min-height:40px}
+button{cursor:pointer}
+img{max-width:100%;display:block}
+.wrap{width:min(1120px,100% - 32px);margin-inline:auto}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;line-height:1.18;margin:0}
+p{margin:0}
+
+/* hero */
+.hero{padding:34px 0 10px}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;background:var(--pink-soft);color:var(--rose-dark);font-weight:700;font-size:.82rem;padding:6px 14px;border-radius:999px}
+.eyebrow svg{width:15px;height:15px;fill:var(--rose)}
+.hero h1{font-size:clamp(2.3rem,6vw,4rem);margin:16px 0 14px}
+.hero h1 em{color:var(--rose);font-style:italic}
+.hero .lead{color:var(--muted);font-size:1.06rem;max-width:52ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:999px;padding:12px 22px;font-weight:700;text-decoration:none;transition:transform .15s,background .15s}
+.btn-primary{background:var(--rose);color:#fff}
+.btn-primary:hover{background:var(--rose-dark);transform:translateY(-1px)}
+.btn-ghost{background:var(--surface);color:var(--rose-dark);border:1.5px solid var(--line)}
+.btn-ghost:hover{border-color:var(--rose)}
+.hero-img{border-radius:28px;overflow:hidden;box-shadow:var(--shadow);border:6px solid var(--surface)}
+.hero-img img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:28px 0 6px}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px;text-align:center}
+.stat b{display:block;font-size:1.35rem;color:var(--rose-dark);font-family:"Playfair Display",serif}
+.stat span{font-size:.82rem;color:var(--muted)}
+
+/* toolbar */
+.toolbar{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);padding:16px 0 12px;margin-top:18px}
+.search-row{display:flex;gap:10px;flex-wrap:wrap}
+.search-box{flex:1 1 260px;display:flex;align-items:center;gap:10px;background:var(--surface);border:1.5px solid var(--line);border-radius:999px;padding:4px 18px}
+.search-box svg{width:19px;height:19px;stroke:var(--rose);flex:none}
+.search-box input{flex:1;border:0;background:transparent;color:var(--ink);outline:none;min-height:42px;min-width:0}
+.search-box:focus-within{border-color:var(--rose)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chip{border:1.5px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:8px 16px;font-weight:600;font-size:.9rem;min-height:40px}
+.chip:hover{border-color:var(--rose)}
+.chip.active{background:var(--rose);border-color:var(--rose);color:#fff}
+.chip .count{opacity:.75;font-weight:500;font-size:.82em}
+.result-note{color:var(--muted);font-size:.9rem;margin-top:10px}
+
+/* cards */
+.section{padding:26px 0 8px}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:18px}
+.section-head h2{font-size:clamp(1.6rem,4vw,2.2rem)}
+.section-head p{color:var(--muted);max-width:56ch}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;box-shadow:0 4px 16px rgba(184,50,85,.06);transition:transform .18s,box-shadow .18s}
+.card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.card-top{height:96px;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.card-top .motif{position:absolute;inset:0;opacity:.5}
+.card-top .cat-icon{width:52px;height:52px;border-radius:50%;background:rgba(255,255,255,.9);display:grid;place-items:center;position:relative}
+.card-top .cat-icon svg{width:27px;height:27px;stroke:var(--rose-dark);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.fav-btn{position:absolute;top:10px;right:10px;width:40px;height:40px;border-radius:50%;border:0;background:rgba(255,255,255,.92);display:grid;place-items:center;z-index:2}
+.fav-btn svg{width:20px;height:20px;fill:none;stroke:var(--rose-dark);stroke-width:2}
+.fav-btn.on svg{fill:var(--rose);stroke:var(--rose)}
+.card-body{padding:18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card-cat{font-size:.76rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--rose)}
+.card h3{font-size:1.22rem}
+.card .excerpt{color:var(--muted);font-size:.94rem;flex:1}
+.card-meta{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:6px}
+.card-meta span{font-size:.83rem;color:var(--muted)}
+.read-btn{border:0;background:var(--pink-soft);color:var(--rose-dark);font-weight:700;border-radius:999px;padding:9px 18px;min-height:40px}
+.read-btn:hover{background:var(--pink)}
+.empty{grid-column:1/-1;text-align:center;background:var(--surface);border:1.5px dashed var(--line);border-radius:var(--radius);padding:44px 20px}
+.empty h3{font-size:1.4rem;margin-bottom:8px}
+.empty p{color:var(--muted);margin-bottom:18px}
+
+/* generator + quiz */
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:26px;box-shadow:0 4px 16px rgba(184,50,85,.06)}
+.panel h2{font-size:1.65rem;margin-bottom:8px}
+.panel .sub{color:var(--muted);margin-bottom:18px}
+.field{margin-bottom:14px}
+.field label{display:block;font-weight:700;font-size:.9rem;margin-bottom:6px}
+.field select{width:100%;border:1.5px solid var(--line);border-radius:12px;padding:10px 14px;background:var(--bg);color:var(--ink);min-height:46px}
+.idea-out{margin-top:18px;background:var(--pink-soft);border-radius:16px;padding:18px;display:none}
+.idea-out.show{display:block}
+.idea-out h3{font-size:1.3rem;color:var(--rose-dark);margin-bottom:6px}
+.idea-out p{color:var(--ink)}
+.idea-out .budget{margin-top:10px;font-weight:700;color:var(--rose-dark);font-size:.92rem}
+.quiz-q{font-weight:700;margin-bottom:12px}
+.quiz-opts{display:grid;gap:9px}
+.quiz-opt{text-align:left;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:14px;padding:12px 16px;min-height:48px}
+.quiz-opt:hover{border-color:var(--rose);background:var(--pink-soft)}
+.quiz-progress{height:8px;background:var(--pink-soft);border-radius:99px;overflow:hidden;margin-bottom:16px}
+.quiz-progress i{display:block;height:100%;background:var(--rose);border-radius:99px;transition:width .3s}
+.quiz-result{display:none;text-align:center;padding:8px 0}
+.quiz-result.show{display:block}
+.quiz-result .heart-big{width:64px;height:64px;margin:0 auto 12px;border-radius:50%;background:var(--pink-soft);display:grid;place-items:center}
+.quiz-result .heart-big svg{width:32px;height:32px;fill:var(--rose)}
+.quiz-result h3{font-size:1.55rem;color:var(--rose-dark);margin-bottom:8px}
+.quiz-result p{color:var(--muted);margin-bottom:18px}
+
+/* tips strip */
+.love-strip{margin:30px 0 8px;background:linear-gradient(120deg,var(--rose),#e8738f);border-radius:24px;padding:30px;color:#fff;display:grid;grid-template-columns:1.2fr .8fr;gap:20px;align-items:center}
+.love-strip h2{font-size:1.7rem;margin-bottom:8px}
+.love-strip p{opacity:.94}
+.love-strip .daily{background:rgba(255,255,255,.16);border-radius:16px;padding:18px}
+.love-strip .daily small{display:block;font-weight:800;letter-spacing:.06em;text-transform:uppercase;font-size:.72rem;opacity:.85;margin-bottom:6px}
+footer{padding:34px 0 44px;text-align:center;color:var(--muted);font-size:.9rem}
+footer .heart-line{display:flex;align-items:center;gap:12px;justify-content:center;margin-bottom:12px}
+footer .heart-line::before,footer .heart-line::after{content:"";height:1px;width:70px;background:var(--line)}
+footer svg{width:18px;height:18px;fill:var(--rose)}
+
+/* dialog */
+dialog{border:0;border-radius:24px;padding:0;width:min(680px,calc(100vw - 28px));max-height:88dvh;background:var(--surface);color:var(--ink);box-shadow:var(--shadow)}
+dialog::backdrop{background:rgba(64,20,35,.55);backdrop-filter:blur(3px)}
+.dlg-head{padding:26px 26px 0;position:relative}
+.dlg-head .card-cat{display:block;margin-bottom:8px}
+.dlg-head h2{font-size:1.8rem;padding-right:48px}
+.dlg-close{position:absolute;top:18px;right:18px;width:42px;height:42px;border-radius:50%;border:0;background:var(--pink-soft);color:var(--rose-dark);font-size:1.15rem;font-weight:800}
+.dlg-body{padding:16px 26px 26px;overflow-y:auto}
+.dlg-body p{margin-bottom:14px;color:var(--ink)}
+.dlg-body h4{margin:18px 0 10px;font-size:1rem}
+.tips{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+.tips li{display:flex;gap:10px;background:var(--surface2);border-radius:12px;padding:11px 14px;font-size:.95rem}
+.tips li svg{width:17px;height:17px;flex:none;margin-top:3px;fill:var(--rose)}
+.dlg-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr}
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .duo{grid-template-columns:1fr}
+  .love-strip{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:560px){
+  .grid{grid-template-columns:1fr}
+  .hero{padding-top:22px}
+  .panel{padding:20px}
+  .dlg-head,.dlg-body{padding-left:20px;padding-right:20px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <section class="hero">
+    <div class="hero-grid">
+      <div>
+        <span class="eyebrow"><svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.7-10-9.3C.4 8.6 2.3 5 5.7 5c2 0 3.4 1.1 4.3 2.4h4C15 6.1 16.4 5 18.3 5c3.4 0 5.3 3.6 3.7 6.7C19.5 16.3 12 21 12 21z" transform="scale(.92) translate(1,0)"/></svg> Kecantikan dan cinta, berdua</span>
+        <h1>Tampil segar, hati <em>makin dekat</em></h1>
+        <p class="lead">Panduan ringan untuk pasangan: perawatan kulit dan rambut, makeup natural, perawatan pria, gaya serasi, kencan hemat, komunikasi yang hangat, dan ide hadiah yang berkesan. Semua sederhana, aman, dan bisa dilakukan di rumah.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#artikel">Baca artikel</a>
+          <a class="btn btn-ghost" href="#generator">Coba generator kencan</a>
+        </div>
+      </div>
+      <figure class="hero-img" style="margin:0">
+        <img src="assets/hero.webp" alt="Ilustrasi pasangan tersenyum di kafe pink lembut dengan bunga, produk perawatan kulit, dan kotak hadiah di meja">
+      </figure>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>24</b><span>artikel pasangan</span></div>
+      <div class="stat"><b>8</b><span>kategori pilihan</span></div>
+      <div class="stat"><b>5</b><span>soal kuis bahasa cinta</span></div>
+      <div class="stat"><b>12+</b><span>ide kencan hemat</span></div>
+    </div>
+  </section>
+
+  <div class="toolbar" id="artikel">
+    <div class="search-row">
+      <label class="search-box">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
+        <input id="search" type="search" placeholder="Cari artikel, contoh: sunscreen, rambut, hadiah..." aria-label="Cari artikel">
+      </label>
+    </div>
+    <div class="chips" id="chips" role="group" aria-label="Filter kategori"></div>
+    <p class="result-note" id="resultNote" aria-live="polite"></p>
+  </div>
+
+  <section class="section" style="padding-top:6px">
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section class="section" id="generator">
+    <div class="duo">
+      <div class="panel">
+        <h2>Generator ide kencan</h2>
+        <p class="sub">Pilih anggaran, suasana, dan waktu. Kami pilihkan satu ide kencan yang pas untuk berdua.</p>
+        <div class="field">
+          <label for="budgetSel">Anggaran</label>
+          <select id="budgetSel">
+            <option value="hemat">Hemat, di bawah Rp50 ribu</option>
+            <option value="sedang">Sedang, Rp50 sampai 150 ribu</option>
+            <option value="spesial">Spesial, di atas Rp150 ribu</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="moodSel">Suasana</label>
+          <select id="moodSel">
+            <option value="santai">Santai dan akrab</option>
+            <option value="romantis">Romantis</option>
+            <option value="seru">Seru dan aktif</option>
+            <option value="kreatif">Kreatif bareng</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="timeSel">Waktu</label>
+          <select id="timeSel">
+            <option value="pagi">Pagi</option>
+            <option value="sore">Sore</option>
+            <option value="malam">Malam</option>
+          </select>
+        </div>
+        <button class="btn btn-primary" id="genBtn" type="button" style="width:100%">Buatkan ide kencan</button>
+        <div class="idea-out" id="ideaOut" aria-live="polite"></div>
+      </div>
+
+      <div class="panel" id="kuis">
+        <h2>Kuis bahasa cinta</h2>
+        <p class="sub">Lima pertanyaan singkat untuk mengenali cara kamu paling merasa dicintai. Ajak pasangan ikut juga, lalu bandingkan hasilnya.</p>
+        <div id="quizBox">
+          <div class="quiz-progress"><i id="quizBar" style="width:0%"></i></div>
+          <p class="quiz-q" id="quizQ"></p>
+          <div class="quiz-opts" id="quizOpts"></div>
+        </div>
+        <div class="quiz-result" id="quizResult">
+          <div class="heart-big"><svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></div>
+          <h3 id="quizTitle"></h3>
+          <p id="quizDesc"></p>
+          <button class="btn btn-ghost" id="quizAgain" type="button">Ulangi kuis</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="love-strip">
+    <div>
+      <h2>Kecantikan paling awet itu rasa nyaman</h2>
+      <p>Kulit terawat dan pakaian rapi memang menyenangkan, tetapi pasangan paling betah pada sikap yang lembut, mau mendengar, dan hadir sepenuh hati. Rawat penampilan, rawat juga perasaan.</p>
+    </div>
+    <div class="daily">
+      <small>Sentuhan kecil hari ini</small>
+      <p id="dailyTip"></p>
+    </div>
+  </section>
+
+  <footer>
+    <div class="heart-line"><svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></div>
+    <p>Cinta Pasangan. Tips umum untuk pasangan, bukan pengganti saran dokter atau tenaga profesional. Bila kulit bermasalah terus menerus, konsultasikan ke dokter kulit.</p>
+  </footer>
+</main>
+
+<dialog id="dlg" aria-labelledby="dlgTitle">
+  <div class="dlg-head">
+    <span class="card-cat" id="dlgCat"></span>
+    <h2 id="dlgTitle"></h2>
+    <button class="dlg-close" id="dlgClose" type="button" aria-label="Tutup artikel">x</button>
+  </div>
+  <div class="dlg-body" id="dlgBody"></div>
+</dialog>
+
+<script>
+var CATS = {
+  kulit:{label:"Perawatan Kulit", color:"#fde7ed", color2:"#f7c8d3", icon:'<path d="M12 3c2 3.2 5 5.6 5 9a5 5 0 0 1-10 0c0-3.4 3-5.8 5-9z"/><path d="M9.5 13.5a2.5 2.5 0 0 0 2.5 2.5"/>'},
+  rambut:{label:"Rambut", color:"#f3e8fd", color2:"#ddc8f7", icon:'<path d="M6 21c-1.5-4 1-6 1-9S5 8 7 4c1.2-2.4 3-3 5-3s3.8.6 5 3c2 4-.5 5.5 0 8s2.5 5 1 9"/><path d="M9 21c-.8-3 .8-4.5.8-7M15 21c.8-3-.8-4.5-.8-7"/>'},
+  makeup:{label:"Makeup Natural", color:"#ffe9e0", color2:"#f7cfc0", icon:'<rect x="9" y="13" width="6" height="8" rx="1"/><path d="M10 13V7l4-3v9"/><path d="M9 17h6"/>'},
+  pria:{label:"Perawatan Pria", color:"#e0eefb", color2:"#bcd8f5", icon:'<circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/><path d="M9.5 8h.01M14.5 8h.01"/>'},
+  gaya:{label:"Gaya Pasangan", color:"#e6f6e9", color2:"#bfe6c8", icon:'<path d="M8 4 3 8l3 3 2-2v11h8V9l2 2 3-3-5-4a4 4 0 0 1-8 0z"/>'},
+  kencan:{label:"Kencan Hemat", color:"#fff3d6", color2:"#f5dd9e", icon:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/><path d="M12 18.5s-2.6-1.7-2.6-3.2c0-.9.7-1.5 1.4-1.5.5 0 .9.3 1.2.7.3-.4.7-.7 1.2-.7.7 0 1.4.6 1.4 1.5 0 1.5-2.6 3.2-2.6 3.2z"/>'},
+  komunikasi:{label:"Komunikasi Cinta", color:"#ffe0ec", color2:"#f5b8d0", icon:'<path d="M21 12a8 8 0 0 1-8 8H4l2-3a8 8 0 1 1 15-5z"/><path d="M12 15.5s-2.4-1.5-2.4-3c0-.8.6-1.4 1.3-1.4.5 0 .8.3 1.1.6.3-.3.6-.6 1.1-.6.7 0 1.3.6 1.3 1.4 0 1.5-2.4 3-2.4 3z"/>'},
+  hadiah:{label:"Ide Hadiah", color:"#fde7ed", color2:"#f2b8c6", icon:'<rect x="3" y="8" width="18" height="4"/><path d="M5 12v9h14v-9M12 8v13"/><path d="M12 8c-4 0-5-1.5-5-3 0-1.2 1-2 2-2 2 0 3 2.5 3 5zm0 0c4 0 5-1.5 5-3 0-1.2-1-2-2-2-2 0-3 2.5-3 5z"/>'}
+};
+
+var ARTICLES = [
+{id:1,cat:"kulit",title:"Rutinitas kulit pagi yang simpel untuk berdua",time:"3 menit baca",excerpt:"Cukup tiga langkah pagi hari agar kulit bersih, lembap, dan siap beraktivitas tanpa ribet.",body:["Banyak pasangan gagal konsisten merawat kulit karena rutinitasnya terlalu panjang. Padahal pagi hari kulit hanya butuh dibersihkan lembut, dilembapkan, lalu dilindungi dari matahari. Tiga langkah ini cukup untuk kebanyakan orang dan mudah dilakukan berdua sebelum berangkat.","Mulailah dengan membasuh wajah memakai air atau pembersih lembut bila kulit terasa berminyak. Lanjutkan pelembap secukupnya, lalu sunscreen sebagai langkah terakhir. Pasangan bisa saling mengingatkan, karena sunscreen adalah langkah yang paling sering terlupa padahal penting untuk menjaga kulit dari kusam dan flek akibat sinar matahari.","Pilih produk yang nyaman dipakai setiap hari. Tekstur yang ringan biasanya lebih mudah konsisten daripada produk mahal yang terasa berat di kulit."],tips:["Cuci wajah maksimal dua kali sehari agar kulit tidak kering","Pakai sunscreen setiap pagi, ulangi bila lama di luar ruangan","Ganti sarung bantal seminggu sekali","Minum air cukup dan tidur teratur membantu kulit tampak segar"]},
+{id:2,cat:"kulit",title:"Mengenal jenis kulit sebelum membeli produk",time:"4 menit baca",excerpt:"Kulit berminyak, kering, kombinasi, atau sensitif butuh pendekatan berbeda. Kenali dulu, baru belanja.",body:["Salah satu penyebab produk terasa tidak cocok adalah jenis kulit yang belum dikenali. Kulit berminyak cenderung berkilau di seluruh wajah, kulit kering terasa ketarik setelah cuci muka, kulit kombinasi berminyak di area dahi hidung dagu tetapi kering di pipi, dan kulit sensitif mudah merah atau perih.","Cara sederhana mengenalinya: cuci wajah, tunggu sekitar satu jam tanpa produk apa pun, lalu perhatikan rasa dan kilau kulit. Hasil pengamatan ini membantu memilih tekstur pelembap dan pembersih yang lebih tepat.","Pasangan sering punya jenis kulit berbeda, jadi tidak perlu memaksakan produk yang sama. Berbagi sunscreen boleh, tetapi pelembap sebaiknya disesuaikan masing masing."],tips:["Uji produk baru di area kecil dulu selama beberapa hari","Perkenalkan satu produk baru dalam satu waktu","Kulit sensitif sebaiknya menghindari pewangi yang kuat","Catat produk yang cocok agar tidak salah beli lagi"]},
+{id:3,cat:"kulit",title:"Masker rumahan yang aman untuk malam santai",time:"3 menit baca",excerpt:"Malam maskeran berdua bisa jadi ritual manis. Pilih bahan lembut dan hindari yang mengiritasi.",body:["Maskeran bersama pasangan adalah cara murah untuk bersantai sambil merawat kulit. Pilih masker lembaran atau masker krim yang memang dibuat untuk wajah, karena formulasinya lebih terukur daripada racikan dapur yang kadang terlalu asam atau kasar.","Hindari mengoleskan lemon, cuka, atau scrub gula kasar ke wajah. Bahan seperti itu bisa membuat kulit perih dan iritasi, terutama kulit sensitif. Madu dan oatmeal memang sering dipakai, tetapi tetap uji dulu di area kecil.","Jadikan momen ini waktu bebas gawai. Sambil menunggu masker, saling bercerita tentang hari masing masing biasanya lebih berkesan daripada maskernya sendiri."],tips:["Maskeran cukup satu sampai dua kali seminggu","Ikuti waktu pakai yang tertulis di kemasan","Hentikan bila kulit terasa panas atau sangat perih","Lanjutkan dengan pelembap setelah masker dilepas"]},
+{id:4,cat:"rambut",title:"Rambut sehat dimulai dari cara keramas",time:"3 menit baca",excerpt:"Keramas yang benar membuat rambut bersih tanpa kering. Kuncinya di kulit kepala, bukan ujung rambut.",body:["Sampo sebenarnya ditujukan untuk membersihkan kulit kepala dari minyak dan kotoran. Gosok lembut dengan ujung jari, bukan kuku, lalu biarkan busa mengalir ke batang rambut saat dibilas. Menggosok ujung rambut keras keras hanya membuat rambut kusut dan mudah patah.","Frekuensi keramas menyesuaikan kondisi. Rambut berminyak mungkin perlu lebih sering, sedangkan rambut kering atau keriting biasanya cukup dua sampai tiga kali seminggu. Tidak ada aturan tunggal yang cocok untuk semua orang.","Setelah keramas, gunakan kondisioner di batang dan ujung rambut, bukan di kulit kepala. Bilas sampai bersih agar rambut tidak terasa lepek."],tips:["Air hangat kuku lebih ramah daripada air panas","Sisir rambut basah dengan sisir bergigi jarang","Keringkan dengan menepuk handuk, jangan digosok kasar","Bersihkan sisir dan sikat rambut secara berkala"]},
+{id:5,cat:"rambut",title:"Mengatasi rambut kusut dan kering tanpa salon",time:"4 menit baca",excerpt:"Rambut kering sering membaik dengan pelembap, potong ujung bercabang, dan mengurangi panas.",body:["Rambut kering dan kusut biasanya disebabkan kombinasi cuaca, alat panas, pewarnaan, dan kurang lembap. Langkah pertama yang paling terasa hasilnya adalah mengurangi frekuensi catokan dan pengering rambut bersuhu tinggi.","Gunakan masker rambut seminggu sekali dan sedikit minyak rambut atau leave in conditioner di ujung rambut setelah keramas. Produk sedikit saja sudah cukup, terlalu banyak membuat rambut berat dan lepek.","Ujung bercabang tidak bisa disatukan lagi oleh produk apa pun. Memotong ujung rambut secara berkala membuat rambut tampak lebih rapi dan sehat. Pasangan bisa membantu merapikan bagian belakang yang sulit dilihat sendiri, asalkan hati hati."],tips:["Pakai pelindung panas sebelum memakai catokan","Ikat rambut longgar saat tidur untuk mengurangi gesekan","Sarung bantal satin membantu rambut tidak mudah kusut","Jangan menyisir rambut keriting saat kering"]},
+{id:6,cat:"rambut",title:"Gaya rambut sederhana untuk kencan",time:"3 menit baca",excerpt:"Tidak perlu ribet. Rambut bersih, rapi, dan wangi ringan sudah membuat penampilan naik kelas.",body:["Untuk kencan, gaya rambut terbaik adalah yang membuatmu percaya diri dan nyaman bergerak. Rambut tergerai rapi, kuncir rendah, atau sanggul sederhana cocok untuk banyak suasana, dari kafe santai sampai makan malam.","Kuncinya ada di persiapan. Keramas di hari yang sama atau sehari sebelumnya, rapikan anak rambut dengan sedikit gel atau minyak, dan pastikan rambut tidak bau apek karena helm atau keringat.","Bagi pria, potongan rapi dan sisiran sederhana sudah cukup. Sedikit pomade atau wax membantu rambut bertahan tanpa terlihat berminyak berlebihan."],tips:["Bawa ikat rambut cadangan di tas","Parfum rambut semprotkan tipis saja","Sesuaikan gaya dengan cuaca dan aktivitas","Tanya pasangan gaya mana yang paling disukai"]},
+{id:7,cat:"makeup",title:"Makeup natural untuk pemula, cukup lima produk",time:"4 menit baca",excerpt:"Tampilan segar seperti kulit sehat bisa dicapai dengan produk sedikit dan teknik ringan.",body:["Makeup natural bertujuan menonjolkan wajah asli, bukan mengubahnya. Mulailah dari kulit yang sudah dilembapkan dan memakai sunscreen. Setelah itu, gunakan alas bedak tipis atau cushion hanya di area yang perlu diratakan.","Blush on warna peach atau pink lembut memberi kesan segar, apalagi dioles tipis di pipi dan sedikit di hidung. Maskara satu lapis membuka mata, lalu lipstik atau lip tint warna bibir alami menyempurnakan tampilan.","Rahasia makeup natural adalah membaurkan semuanya dengan baik. Tepuk tepuk produk memakai jari bersih atau spons lembap agar tidak terlihat menempel tebal."],tips:["Pilih warna alas bedak yang sama dengan leher","Blush on krim mudah dibaurkan pemula","Bersihkan kuas dan spons secara rutin","Hapus makeup sebelum tidur, tanpa kecuali"]},
+{id:8,cat:"makeup",title:"Lipstik awet dan bibir tetap lembap",time:"3 menit baca",excerpt:"Bibir kering membuat lipstik pecah. Rawat dulu bibirnya, warnanya akan jauh lebih bagus.",body:["Bibir yang kering dan mengelupas membuat lipstik apa pun terlihat tidak rapi. Biasakan memakai lip balm sebelum tidur dan sebelum makeup. Bila bibir sangat kering, kompres lembut dengan handuk hangat lalu oles pelembap bibir.","Agar warna lebih awet, oles lipstik tipis, tepuk dengan tisu, lalu oles sekali lagi. Cara berlapis tipis ini lebih tahan lama daripada satu lapisan tebal yang mudah bergeser.","Pilih warna yang membuat wajah cerah. Untuk kencan santai, warna nude pink atau mauve lembut aman untuk banyak warna kulit."],tips:["Jangan menjilat bibir, itu membuatnya makin kering","Minum air cukup membantu bibir tidak pecah","Lip tint cocok untuk tampilan sangat natural","Simpan lip balm di tas untuk dipakai ulang"]},
+{id:9,cat:"makeup",title:"Alis rapi tanpa terlihat digambar tebal",time:"3 menit baca",excerpt:"Ikuti bentuk alis asli, isi bagian yang kosong saja, lalu sisir agar hasilnya lembut.",body:["Alis yang terlalu tebal dan gelap sering membuat wajah terlihat keras. Kuncinya adalah mengikuti bentuk alis asli dan hanya mengisi bagian yang jarang atau kosong dengan goresan pendek menyerupai rambut.","Pilih pensil atau powder alis satu tingkat lebih terang dari warna rambut. Warna yang lebih lembut terlihat lebih natural di siang hari dan di foto.","Setelah diisi, sisir alis dengan spoolie agar warnanya menyebar rata. Langkah kecil ini membuat hasil akhir jauh lebih halus."],tips:["Gambar alis dengan cahaya terang agar simetris","Mulai dari tengah alis, bukan dari pangkal","Rapikan rambut liar di bawah alis secukupnya","Bersihkan spoolie secara berkala"]},
+{id:10,cat:"pria",title:"Perawatan wajah pria yang tidak ribet",time:"3 menit baca",excerpt:"Pria juga butuh cuci muka, pelembap, dan sunscreen. Tiga langkah, dua menit, selesai.",body:["Kulit pria umumnya lebih berminyak dan sering terpapar debu serta matahari saat beraktivitas. Rutinitas sederhana jauh lebih baik daripada tidak sama sekali: pembersih wajah pagi dan malam, pelembap ringan, dan sunscreen di pagi hari.","Sabun mandi batangan biasanya terlalu keras untuk wajah dan membuat kulit kering ketarik. Pembersih wajah khusus terasa lebih nyaman dan tidak mahal, banyak pilihan di kisaran harga terjangkau.","Pasangan bisa membantu dengan mengingatkan tanpa mengejek. Banyak pria mulai peduli perawatan karena pasangannya mencontohkan dengan santai."],tips:["Pilih pelembap gel bila kulit berminyak","Jangan memencet jerawat, bekasnya lebih lama hilang","Ganti handuk wajah secara berkala","Sunscreen juga untuk pria yang kerja di lapangan"]},
+{id:11,cat:"pria",title:"Cukur bersih tanpa iritasi",time:"4 menit baca",excerpt:"Kulit perih setelah cukur biasanya karena pisau tumpul dan teknik yang terburu buru.",body:["Cukur yang nyaman dimulai dari kulit yang lembut. Cukur setelah mandi air hangat atau kompres wajah dengan handuk hangat agar rambut lebih lunak dan mudah dipotong.","Gunakan krim atau gel cukur, lalu cukur searah tumbuhnya rambut untuk mengurangi iritasi dan rambut tumbuh ke dalam. Bilas pisau cukur sering sering dan jangan menekan terlalu keras.","Setelah cukur, bilas air dingin, keringkan dengan menepuk, lalu oles pelembap tanpa pewangi kuat. Ganti mata pisau secara berkala, pisau tumpul adalah penyebab utama kulit perih dan luka kecil."],tips:["Jangan berbagi pisau cukur dengan orang lain","Simpan pisau cukur di tempat kering","Hindari aftershave beralkohol tinggi bila kulit sensitif","Beri jeda cukur bila kulit sedang iritasi"]},
+{id:12,cat:"pria",title:"Wangi yang enak tanpa menyengat",time:"3 menit baca",excerpt:"Parfum yang baik tercium saat dekat, bukan memenuhi ruangan. Begini cara memakainya.",body:["Banyak pria memakai parfum terlalu banyak karena hidung sendiri cepat terbiasa dengan wanginya. Padahal pasangan dan orang sekitar menciumnya jauh lebih kuat. Dua sampai tiga semprotan biasanya sudah cukup.","Semprotkan di titik nadi seperti leher dan pergelangan tangan, bukan digosok gosok setelahnya. Menggosok parfum membuat wanginya lebih cepat berubah dan hilang.","Wangi segar seperti citrus dan aquatic cocok untuk siang dan cuaca panas Indonesia. Wangi hangat seperti kayu dan vanila lebih pas untuk malam. Yang terpenting, mandi dan pakaian bersih adalah fondasi wangi yang enak."],tips:["Pakai parfum setelah mandi saat kulit lembap","Jangan semprot ke pakaian putih, bisa meninggalkan noda","Deodoran dipakai di kulit kering setelah mandi","Tanya pasangan wangi mana yang paling disukai"]},
+{id:13,cat:"gaya",title:"Pakaian serasi tanpa harus kembar persis",time:"3 menit baca",excerpt:"Serasi itu soal warna dan suasana yang nyambung, bukan baju yang sama persis.",body:["Pasangan yang tampil serasi terlihat kompak di foto dan nyaman dipandang. Caranya bukan memakai baju identik, melainkan menyamakan palet warna dan tingkat formalitas pakaian.","Misalnya satu memakai atasan putih dan bawahan cokelat, pasangannya memakai dress krem dengan aksen cokelat. Warna yang masih satu keluarga membuat tampilan menyatu tanpa terlihat seperti seragam.","Sepakati dulu suasana acaranya. Bila satu memakai kemeja rapi dan yang lain kaos santai, foto bersama akan terlihat timpang. Komunikasi kecil sebelum berangkat menghindarkan salah kostum."],tips:["Pilih dua sampai tiga warna utama untuk berdua","Samakan tingkat rapi pakaian dengan acara","Aksesori senada bisa jadi pengikat tampilan","Foto uji sebentar sebelum berangkat"]},
+{id:14,cat:"gaya",title:"Warna pakaian yang membuat wajah cerah",time:"4 menit baca",excerpt:"Warna yang tepat membuat kulit tampak segar. Kenali undertone kulitmu dengan cara sederhana.",body:["Setiap orang punya undertone kulit hangat, dingin, atau netral. Cara mudah mengeceknya: lihat urat nadi di pergelangan tangan di cahaya alami. Urat kehijauan cenderung undertone hangat, kebiruan cenderung dingin, dan campuran keduanya netral.","Undertone hangat biasanya cocok dengan warna earthy seperti cokelat, krem, olive, dan merah bata. Undertone dingin bersinar dengan pink lembut, biru, ungu muda, dan putih bersih. Undertone netral beruntung karena cocok dengan banyak warna.","Ini bukan aturan kaku. Warna favorit yang membuat percaya diri tetap yang terbaik. Panduan ini hanya membantu saat bingung memilih baju untuk acara bersama pasangan."],tips:["Coba warna dekat wajah di cermin cahaya alami","Putih tulang lebih lembut daripada putih menyala","Pink lembut cocok untuk banyak warna kulit","Simpan foto outfit yang paling dipuji pasangan"]},
+{id:15,cat:"gaya",title:"Tampil rapi dengan anggaran terbatas",time:"3 menit baca",excerpt:"Rapi itu soal fit, kebersihan, dan perawatan pakaian, bukan merek terkenal.",body:["Pakaian yang pas di badan selalu terlihat lebih mahal daripada pakaian bermerek yang kebesaran atau kekecilan. Perhatikan panjang celana, lebar bahu kemeja, dan apakah pakaian membuatmu nyaman bergerak.","Pakaian bersih, disetrika, dan bebas bau adalah fondasi tampil rapi. Sepatu bersih juga berpengaruh besar, orang sering menilai kerapian dari sepatu.","Belanja hemat bisa dilakukan dengan membeli pakaian dasar warna netral yang mudah dipadukan. Sedikit pakaian yang serbaguna lebih berguna daripada lemari penuh yang jarang dipakai."],tips:["Setrika atau uap pakaian sebelum acara","Perbaiki kancing lepas dan jahitan terbuka","Cuci sepatu putih secara berkala","Pilih bahan yang tidak mudah kusut untuk bepergian"]},
+{id:16,cat:"kencan",title:"Kencan hemat di taman kota",time:"3 menit baca",excerpt:"Bekal sederhana, tikar, dan sore yang cerah bisa jadi kencan paling berkesan.",body:["Kencan tidak harus mahal untuk terasa istimewa. Piknik di taman kota dengan bekal buatan sendiri memberi ruang ngobrol santai tanpa kebisingan dan tanpa tagihan besar.","Siapkan makanan ringan yang mudah dibawa seperti roti isi, buah potong, dan minuman dingin. Bawa tikar, tisu, dan kantong sampah agar tempat tetap bersih setelah dipakai.","Pilih waktu sore menjelang matahari terbenam agar tidak panas dan cahaya foto bagus. Kegiatan sederhana seperti membaca buku bergantian atau bermain kartu membuat waktu terasa cepat berlalu."],tips:["Cek cuaca sebelum berangkat","Bawa air minum cukup","Datang lebih awal untuk dapat tempat teduh","Simpan gawai, fokus ke pasangan"]},
+{id:17,cat:"kencan",title:"Masak bareng di rumah, kencan paling akrab",time:"4 menit baca",excerpt:"Memasak bersama melatih kerja sama dan hasilnya bisa dinikmati berdua dengan bangga.",body:["Memasak bareng adalah kencan yang hangat karena ada kegiatan, obrolan, dan hasil yang dinikmati bersama. Pilih menu sederhana yang disukai berdua, misalnya pasta aglio olio, nasi goreng spesial, atau pancake untuk sarapan.","Bagi tugas dengan adil. Satu menyiapkan bahan, satu memasak, lalu cuci piring bersama. Kerja sama kecil seperti ini melatih komunikasi dan rasa saling menghargai.","Tidak perlu menu mewah. Yang membuat berkesan adalah prosesnya, termasuk tertawa saat masakan tidak sempurna. Dokumentasikan hasilnya untuk kenangan."],tips:["Siapkan semua bahan sebelum mulai memasak","Putar musik santai selama memasak","Cicipi dan sesuaikan rasa bersama","Rapikan dapur bersama setelah makan"]},
+{id:18,cat:"kencan",title:"Jalan pagi dan sarapan berdua",time:"3 menit baca",excerpt:"Kencan pagi terasa segar, sepi, dan murah. Cocok untuk pasangan yang sibuk di malam hari.",body:["Banyak pasangan hanya kencan di malam hari, padahal pagi menawarkan suasana berbeda. Udara segar, jalanan sepi, dan cahaya lembut membuat jalan pagi terasa menenangkan.","Akhiri jalan pagi dengan sarapan di warung atau kedai favorit. Bubur ayam, nasi uduk, atau roti dan kopi sederhana sudah cukup untuk menutup pagi dengan hangat.","Kencan pagi juga menyehatkan. Bergerak bersama di awal hari membuat badan bugar dan suasana hati lebih baik untuk menjalani aktivitas masing masing."],tips:["Sepakati jam bangun sejak malam sebelumnya","Pakai sepatu yang nyaman untuk berjalan","Bawa uang tunai kecil untuk warung","Foto langit pagi untuk kenangan"]},
+{id:19,cat:"komunikasi",title:"Mendengar aktif, kunci merasa dicintai",time:"4 menit baca",excerpt:"Sering kali pasangan tidak butuh solusi, hanya butuh didengar sampai selesai.",body:["Mendengar aktif berarti memberi perhatian penuh saat pasangan bercerita: letakkan gawai, tatap matanya, dan jangan memotong. Setelah selesai, ulangi inti ceritanya dengan kalimat sendiri agar ia merasa dipahami.","Banyak pertengkaran membesar bukan karena masalahnya, melainkan karena merasa tidak didengar. Ketika pasangan merasa dipahami, emosi biasanya mereda dan solusi lebih mudah dicari bersama.","Tanyakan dulu kebutuhan pasangan: mau didengar saja atau mau dibantu cari jalan keluar. Pertanyaan sederhana ini menghindarkan banyak salah paham."],tips:["Jangan memotong cerita pasangan","Hindari membalas dengan cerita sendiri terus menerus","Akui perasaan pasangan sebelum memberi saran","Matikan notifikasi saat ngobrol serius"]},
+{id:20,cat:"komunikasi",title:"Mengungkapkan kebutuhan tanpa menyalahkan",time:"4 menit baca",excerpt:"Kalimat aku merasa jauh lebih lembut daripada kamu selalu. Begini cara menyusunnya.",body:["Saat kesal, kalimat yang diawali kamu selalu atau kamu tidak pernah membuat pasangan defensif. Ganti dengan pola aku merasa, saat, dan aku butuh. Contohnya: aku merasa sedih saat pesanku lama tidak dibalas, aku butuh kabar singkat saja.","Pola ini menyampaikan perasaan dan kebutuhan tanpa menyerang pribadi pasangan. Pasangan jadi lebih mudah memahami dan memenuhi kebutuhan itu.","Pilih waktu yang tenang untuk menyampaikan hal penting, bukan saat sama sama lelah atau lapar. Nada lembut dan waktu tepat membuat pesan yang sama terasa sangat berbeda."],tips:["Fokus ke satu masalah dalam satu pembicaraan","Hindari mengungkit kesalahan lama","Ucapkan terima kasih saat kebutuhan dipenuhi","Minta maaf dengan tulus bila memang salah"]},
+{id:21,cat:"komunikasi",title:"Ritual kecil yang menjaga kedekatan",time:"3 menit baca",excerpt:"Kedekatan dibangun dari kebiasaan kecil yang konsisten, bukan acara besar sesekali.",body:["Pasangan yang awet biasanya punya ritual kecil: menyapa selamat pagi, bercerita sebelum tidur, atau minum teh bersama di akhir pekan. Ritual ini memberi rasa aman dan terhubung setiap hari.","Tidak perlu lama. Sepuluh menit ngobrol tanpa gawai setiap malam sudah berarti besar. Yang penting konsisten dan benar benar hadir, bukan sekadar berada di ruangan yang sama.","Buat ritual versi kalian sendiri. Semakin personal ritualnya, semakin kuat rasa kebersamaannya."],tips:["Tetapkan waktu ngobrol harian tanpa gawai","Ucapkan satu hal yang disyukuri dari pasangan","Rayakan pencapaian kecil bersama","Jaga ritual meski sedang sibuk, sesuaikan durasinya"]},
+{id:22,cat:"hadiah",title:"Hadiah berkesan tidak harus mahal",time:"3 menit baca",excerpt:"Hadiah yang menyentuh biasanya menunjukkan perhatian, bukan harga.",body:["Hadiah paling diingat pasangan sering kali bukan yang termahal, melainkan yang paling menunjukkan bahwa kamu memperhatikan. Buku dari penulis favoritnya, camilan kesukaannya saat lelah, atau foto bersama yang dicetak rapi bisa sangat berarti.","Kuncinya adalah mengingat detail kecil yang pernah ia sebutkan. Catat keinginan pasangan yang terucap sepintas, lalu wujudkan di momen yang tidak terduga.","Tambahkan kartu tulisan tangan. Kalimat sederhana yang tulus sering disimpan bertahun tahun, jauh lebih lama daripada barangnya."],tips:["Catat keinginan kecil pasangan di catatan gawai","Bungkus hadiah rapi, kesan pertama itu penting","Tulis kartu dengan kalimat personal","Berikan di momen tak terduga agar lebih berkesan"]},
+{id:23,cat:"hadiah",title:"Paket perawatan diri untuk pasangan",time:"4 menit baca",excerpt:"Susun kotak kecil berisi produk perawatan favoritnya. Personal, berguna, dan manis.",body:["Paket perawatan diri adalah hadiah yang hampir selalu terpakai. Isinya bisa berupa lip balm, masker lembaran, hand cream, lilin aromaterapi, dan camilan favorit, disusun dalam kotak dengan pita pink lembut.","Sesuaikan isi dengan kebiasaan pasangan. Untuk yang suka makeup natural, tambahkan lip tint warna lembut. Untuk pria, paket berisi pomade, parfum mini, dan pelembap wajah akan terasa perhatian sekali.","Pastikan produk sesuai jenis kulit pasangan dan belum kedaluwarsa. Hadiah perawatan yang tepat menunjukkan kamu peduli pada kesehatannya, bukan hanya penampilannya."],tips:["Cek tanggal kedaluwarsa setiap produk","Pilih aroma yang disukai pasangan","Sertakan kartu berisi alasan memilih tiap isi","Jangan memberi produk pemutih instan yang tidak jelas"]},
+{id:24,cat:"hadiah",title:"Hadiah pengalaman, kenangan yang tinggal lama",time:"3 menit baca",excerpt:"Tiket, kelas, atau perjalanan singkat memberi kenangan yang tidak bisa dibeli ulang.",body:["Penelitian kebahagiaan menunjukkan pengalaman sering memberi kebahagiaan lebih awet daripada barang. Hadiah pengalaman untuk pasangan bisa berupa kelas memasak, tiket pertunjukan, pijat berdua, atau perjalanan singkat ke kota sebelah.","Pilih pengalaman yang sesuai minat pasangan, bukan hanya keinginanmu. Hadiah terbaik adalah yang membuat penerimanya merasa dikenal dan dimengerti.","Dokumentasikan momennya dengan foto dan simpan tiketnya. Kenangan kecil seperti ini menjadi cerita yang diulang bertahun tahun."],tips:["Sesuaikan jadwal dengan waktu luang pasangan","Siapkan rencana cadangan bila cuaca buruk","Cetak satu foto terbaik untuk dipajang","Tuliskan undangan hadiah dengan cara kreatif"]}
+];
+
+var state = {cat:"semua", q:"", favs:{}};
+var grid = document.getElementById("grid");
+var chipsEl = document.getElementById("chips");
+var noteEl = document.getElementById("resultNote");
+var heartSvg = '<svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>';
+
+function favCount(){ return Object.keys(state.favs).length; }
+
+function renderChips(){
+  var html = "";
+  var all = [{key:"semua",label:"Semua",n:ARTICLES.length}];
+  Object.keys(CATS).forEach(function(k){
+    all.push({key:k,label:CATS[k].label,n:ARTICLES.filter(function(a){return a.cat===k;}).length});
+  });
+  all.push({key:"favorit",label:"Favorit saya",n:favCount()});
+  all.forEach(function(c){
+    html += '<button type="button" class="chip'+(state.cat===c.key?" active":"")+'" data-cat="'+c.key+'">'+c.label+' <span class="count">('+c.n+')</span></button>';
+  });
+  chipsEl.innerHTML = html;
+  chipsEl.querySelectorAll(".chip").forEach(function(b){
+    b.addEventListener("click",function(){ state.cat=b.getAttribute("data-cat"); render(); });
+  });
+}
+
+function filtered(){
+  var q = state.q.trim().toLowerCase();
+  return ARTICLES.filter(function(a){
+    if(state.cat==="favorit" && !state.favs[a.id]) return false;
+    if(state.cat!=="semua" && state.cat!=="favorit" && a.cat!==state.cat) return false;
+    if(!q) return true;
+    var hay = (a.title+" "+a.excerpt+" "+CATS[a.cat].label+" "+a.body.join(" ")).toLowerCase();
+    return q.split(/\s+/).every(function(w){ return hay.indexOf(w)>-1; });
+  });
+}
+
+function motif(color2){
+  var circles="";
+  for(var i=0;i<7;i++){
+    var x=30+i*52, y=(i%2?18:58), r=10+(i%3)*7;
+    circles+='<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+color2+'"/>';
+  }
+  return '<svg class="motif" viewBox="0 0 360 96" preserveAspectRatio="none" aria-hidden="true">'+circles+'</svg>';
+}
+
+function render(){
+  renderChips();
+  var list = filtered();
+  if(state.cat==="favorit" && favCount()===0 && !state.q){
+    noteEl.textContent = "Belum ada favorit. Ketuk ikon hati di kartu artikel untuk menyimpannya di sini selama halaman dibuka.";
+  } else {
+    noteEl.textContent = "Menampilkan "+list.length+" dari "+ARTICLES.length+" artikel"+(state.q?(' untuk pencarian "'+state.q+'"'):"")+".";
+  }
+  if(!list.length){
+    grid.innerHTML = '<div class="empty"><h3>Tidak ada artikel yang cocok</h3><p>Coba kata kunci lain atau pilih kategori berbeda.</p><button type="button" class="btn btn-primary" id="resetBtn">Lihat semua artikel</button></div>';
+    document.getElementById("resetBtn").addEventListener("click",function(){
+      state.cat="semua"; state.q=""; document.getElementById("search").value=""; render();
+    });
+    return;
+  }
+  grid.innerHTML = list.map(function(a){
+    var c = CATS[a.cat];
+    var on = state.favs[a.id] ? " on" : "";
+    return '<article class="card">'
+      +'<div class="card-top" style="background:linear-gradient(120deg,'+c.color+','+c.color2+')">'
+      + motif(c.color2)
+      +'<span class="cat-icon"><svg viewBox="0 0 24 24">'+c.icon+'</svg></span>'
+      +'<button type="button" class="fav-btn'+on+'" data-fav="'+a.id+'" aria-label="'+(on?"Hapus dari favorit":"Simpan ke favorit")+': '+a.title+'" aria-pressed="'+(!!on)+'">'+heartSvg+'</button>'
+      +'</div>'
+      +'<div class="card-body"><span class="card-cat">'+c.label+'</span>'
+      +'<h3>'+a.title+'</h3><p class="excerpt">'+a.excerpt+'</p>'
+      +'<div class="card-meta"><span>'+a.time+'</span>'
+      +'<button type="button" class="read-btn" data-read="'+a.id+'">Baca artikel</button></div>'
+      +'</div></article>';
+  }).join("");
+  grid.querySelectorAll("[data-fav]").forEach(function(b){
+    b.addEventListener("click",function(){ toggleFav(+b.getAttribute("data-fav")); });
+  });
+  grid.querySelectorAll("[data-read]").forEach(function(b){
+    b.addEventListener("click",function(){ openArticle(+b.getAttribute("data-read")); });
+  });
+}
+
+function toggleFav(id){
+  if(state.favs[id]) delete state.favs[id]; else state.favs[id]=true;
+  render();
+}
+
+document.getElementById("search").addEventListener("input",function(e){
+  state.q = e.target.value; render();
+});
+
+/* detail dialog */
+var dlg = document.getElementById("dlg");
+var currentId = null;
+function openArticle(id){
+  var a = ARTICLES.filter(function(x){return x.id===id;})[0];
+  if(!a) return;
+  currentId = id;
+  document.getElementById("dlgCat").textContent = CATS[a.cat].label+" · "+a.time;
+  document.getElementById("dlgTitle").textContent = a.title;
+  var favOn = !!state.favs[id];
+  document.getElementById("dlgBody").innerHTML =
+    a.body.map(function(p){return "<p>"+p+"</p>";}).join("")
+    +"<h4>Tips praktis</h4><ul class='tips'>"
+    + a.tips.map(function(t){return "<li>"+heartSvg+"<span>"+t+"</span></li>";}).join("")
+    +"</ul><div class='dlg-actions'>"
+    +"<button type='button' class='btn "+(favOn?"btn-ghost":"btn-primary")+"' id='dlgFav'>"+(favOn?"Hapus dari favorit":"Simpan ke favorit")+"</button>"
+    +"<button type='button' class='btn btn-ghost' id='dlgBack'>Kembali ke daftar</button></div>";
+  document.getElementById("dlgFav").addEventListener("click",function(){ toggleFav(currentId); openArticle(currentId); });
+  document.getElementById("dlgBack").addEventListener("click",function(){ dlg.close(); });
+  if(!dlg.open) dlg.showModal();
+  dlg.scrollTop = 0;
+}
+document.getElementById("dlgClose").addEventListener("click",function(){ dlg.close(); });
+dlg.addEventListener("click",function(e){ if(e.target===dlg) dlg.close(); });
+
+/* generator kencan */
+var IDEAS = {
+  hemat:{
+    santai:{pagi:["Jalan pagi dan sarapan bubur","Jalan santai keliling lingkungan atau taman terdekat, lalu sarapan bubur ayam atau nasi uduk berdua. Ngobrol tanpa gawai selama perjalanan."],sore:["Piknik tikar di taman kota","Bawa bekal roti isi dan buah potong dari rumah, gelar tikar di taman, dan nikmati sore sambil bermain kartu atau membaca bergantian."],malam:["Nonton film di rumah ala bioskop","Matikan lampu, buat popcorn sendiri, dan tonton film favorit berdua dengan selimut dan minuman hangat."]},
+    romantis:{pagi:["Sarapan buatan sendiri di teras","Masak pancake atau roti bakar bersama, sajikan dengan bunga kecil dari halaman, dan sarapan perlahan tanpa terburu buru."],sore:["Berburu matahari terbenam","Pergi ke titik terbaik melihat matahari terbenam di kotamu, bawa minuman dingin, dan foto berdua dengan cahaya sore."],malam:["Makan malam lilin di rumah","Masak menu sederhana, nyalakan lilin, putar musik lembut, dan makan berdua seperti di restoran."]},
+    seru:{pagi:["Olahraga ringan berdua","Joging santai, senam bersama dari video, atau bersepeda keliling kompleks. Akhiri dengan jus buah segar."],sore:["Jelajah pasar sore","Kunjungi pasar sore atau bazar terdekat, cicipi jajanan bergantian dengan anggaran yang disepakati."],malam:["Permainan papan dan camilan","Main kartu, catur, atau permainan kata berdua dengan taruhan pijat bahu untuk yang kalah."]},
+    kreatif:{pagi:["Sesi foto pagi hari","Berburu spot foto bagus di sekitar rumah dengan cahaya pagi, bergantian jadi fotografer dan model."],sore:["Melukis atau mewarnai bersama","Siapkan kertas dan pensil warna, gambar satu sama lain atau pemandangan di depan mata, lalu tukar hasilnya."],malam:["Tulis surat untuk masa depan","Tulis surat untuk dibuka setahun lagi, simpan dalam amplop, dan ceritakan harapan masing masing."]}
+  },
+  sedang:{
+    santai:{pagi:["Brunch di kafe kecil","Pilih kafe lokal yang belum pernah dicoba, pesan menu sarapan, dan nikmati pagi tanpa jadwal ketat."],sore:["Kopi sore dan toko buku","Ngopi di kedai favorit lalu mampir toko buku, masing masing memilih satu buku untuk pasangannya."],malam:["Makan malam di warung legendaris","Coba tempat makan legendaris di kotamu yang selalu ingin dikunjungi, pesan menu andalannya untuk berbagi."]},
+    romantis:{pagi:["Sarapan di tempat dengan pemandangan","Cari tempat sarapan dengan pemandangan sawah, sungai, atau kota dari ketinggian."],sore:["Kafe dan buket bunga kecil","Ngopi sore lalu belikan buket bunga kecil di penjual bunga terdekat sebagai kejutan."],malam:["Makan malam dan jalan malam","Makan malam sederhana dilanjutkan jalan santai menikmati lampu kota sambil bergandengan tangan."]},
+    seru:{pagi:["Kelas olahraga atau renang","Ikut kelas yoga, zumba, atau berenang pagi berdua, lalu sarapan sehat setelahnya."],sore:["Main bowling atau arkade","Tantang pasangan di permainan arkade atau bowling, yang kalah traktir es krim."],malam:["Nonton bioskop pilihan pasangan","Bergantian memilih film. Kali ini pasangan yang menentukan, kamu yang menemani dengan sepenuh hati."]},
+    kreatif:{pagi:["Kelas memasak singkat","Ikut kelas memasak atau membuat kue berdua, hasilnya dibawa pulang untuk dinikmati."],sore:["Membuat kerajinan tangan","Buat gelang, lilin, atau hiasan dari bahan sederhana yang dibeli di toko kerajinan."],malam:["Karaoke rumahan","Sewa ruang karaoke kecil atau karaoke di rumah, nyanyikan lagu kenangan berdua."]}
+  },
+  spesial:{
+    santai:{pagi:["Staycation sarapan di hotel lokal","Menginap semalam di hotel dalam kota dan nikmati sarapan santai tanpa memikirkan pekerjaan rumah."],sore:["Spa atau pijat berdua","Pesan paket pijat pasangan untuk melepas lelah, dilanjutkan teh hangat dan obrolan santai."],malam:["Makan malam fine dining","Reservasi restoran spesial, berdandan rapi serasi, dan rayakan kebersamaan kalian."]},
+    romantis:{pagi:["Perjalanan singkat ke kota sebelah","Berangkat pagi ke destinasi dekat, sarapan di perjalanan, dan pulang sore dengan oleh oleh kecil."],sore:["Foto sesi pasangan","Sewa fotografer untuk sesi foto singkat di lokasi favorit, hasilnya dicetak untuk dipajang di rumah."],malam:["Makan malam di rooftop","Nikmati makan malam dengan pemandangan lampu kota dari ketinggian, lengkapi dengan hidangan penutup favorit."]},
+    seru:{pagi:["Wisata alam dan trekking ringan","Kunjungi air terjun, bukit, atau pantai terdekat untuk trekking ringan dan piknik spesial."],sore:["Wahana permainan berdua","Main di taman hiburan atau wahana air, coba wahana yang belum pernah berani dicoba."],malam:["Pertunjukan langsung","Tonton konser, teater, atau pertunjukan komedi langsung untuk pengalaman yang sulit dilupakan."]},
+    kreatif:{pagi:["Workshop kerajinan premium","Ikut workshop membuat parfum, keramik, atau cokelat berdua dan bawa pulang karya kalian."],sore:["Kelas melukis dengan panduan","Ikut kelas melukis berpasangan, lukisan kalian bisa saling melengkapi saat dipajang berdampingan."],malam:["Degustasi menu chef","Ikut pengalaman mencicipi menu spesial dari koki lokal sambil belajar cerita di balik hidangannya."]}
+  }
+};
+var BUDGET_LABEL = {hemat:"Perkiraan biaya: di bawah Rp50 ribu",sedang:"Perkiraan biaya: Rp50 sampai 150 ribu",spesial:"Perkiraan biaya: di atas Rp150 ribu"};
+document.getElementById("genBtn").addEventListener("click",function(){
+  var b=document.getElementById("budgetSel").value;
+  var m=document.getElementById("moodSel").value;
+  var t=document.getElementById("timeSel").value;
+  var idea=IDEAS[b][m][t];
+  var out=document.getElementById("ideaOut");
+  out.innerHTML="<h3>"+idea[0]+"</h3><p>"+idea[1]+"</p><p class='budget'>"+BUDGET_LABEL[b]+"</p>";
+  out.classList.add("show");
+});
+
+/* kuis bahasa cinta */
+var QUIZ = [
+ {q:"Apa yang paling membuatmu merasa dicintai?",opts:[["Pasangan memuji dan menyemangatiku","kata"],["Pasangan meluangkan waktu khusus untukku","waktu"],["Pasangan memberi hadiah kecil yang kupikirkan","hadiah"],["Pasangan membantu pekerjaanku tanpa diminta","bantuan"],["Pasangan memeluk dan menggenggam tanganku","sentuhan"]]},
+ {q:"Saat sedang lelah dan sedih, kamu paling butuh...",opts:[["Kata kata menenangkan dari pasangan","kata"],["Ditemani duduk bersama tanpa banyak bicara","waktu"],["Dibawakan makanan atau minuman favorit","hadiah"],["Pekerjaan rumah dibantu sampai selesai","bantuan"],["Dipeluk lama sampai tenang","sentuhan"]]},
+ {q:"Hadiah ulang tahun yang paling berkesan bagimu adalah...",opts:[["Kartu berisi tulisan tulus dari pasangan","kata"],["Seharian jalan berdua ke tempat favorit","waktu"],["Barang yang sudah lama kuinginkan","hadiah"],["Pasangan menyiapkan semuanya tanpa kubantu","bantuan"],["Pijat dan pelukan seharian","sentuhan"]]},
+ {q:"Hal kecil yang paling sering kamu harapkan dari pasangan...",opts:[["Pesan singkat yang manis di tengah hari","kata"],["Ngobrol sebelum tidur tanpa gawai","waktu"],["Oleh oleh kecil saat ia bepergian","hadiah"],["Inisiatif membantu hal yang sedang kukerjakan","bantuan"],["Bergandengan tangan saat jalan bersama","sentuhan"]]},
+ {q:"Kamu merasa paling dekat dengan pasangan saat...",opts:[["Kami saling mengungkapkan perasaan dengan jujur","kata"],["Kami melakukan kegiatan berdua tanpa gangguan","waktu"],["Ia mengingat detail kecil kesukaanku","hadiah"],["Kami bekerja sama menyelesaikan sesuatu","bantuan"],["Kami bersandar dan bersentuhan dengan nyaman","sentuhan"]]}
+];
+var LANG = {
+ kata:{title:"Bahasa cintamu: Kata Kata Penegasan",desc:"Kamu merasa dicintai lewat pujian, semangat, dan ungkapan sayang yang tulus. Sampaikan ini ke pasangan, dan jangan ragu memuji pasanganmu juga, karena kata baik menular."},
+ waktu:{title:"Bahasa cintamu: Waktu Berkualitas",desc:"Kehadiran penuh pasangan adalah hadiah terbesar bagimu. Jadwalkan waktu berdua tanpa gawai secara rutin, meski singkat, dan jaga komitmen itu bersama."},
+ hadiah:{title:"Bahasa cintamu: Menerima Hadiah",desc:"Hadiah bagimu adalah tanda bahwa pasangan mengingat dan memikirkanmu. Bukan soal harga, melainkan perhatian di baliknya. Sampaikan kesukaanmu agar pasangan mudah memilih."},
+ bantuan:{title:"Bahasa cintamu: Tindakan Melayani",desc:"Kamu merasa dicintai saat pasangan membantu meringankan bebanmu. Bagi tugas dengan jelas dan ucapkan terima kasih setiap kali pasangan berinisiatif membantu."},
+ sentuhan:{title:"Bahasa cintamu: Sentuhan Fisik",desc:"Pelukan, genggaman tangan, dan kedekatan fisik membuatmu merasa aman dan dicintai. Sampaikan kebutuhan ini ke pasangan agar ia tahu cara menenangkanmu."}
+};
+var quizStep=0, quizScore={};
+function renderQuiz(){
+  var box=document.getElementById("quizBox"), res=document.getElementById("quizResult");
+  if(quizStep>=QUIZ.length){
+    var best=null,bestN=-1;
+    Object.keys(quizScore).forEach(function(k){ if(quizScore[k]>bestN){bestN=quizScore[k];best=k;} });
+    document.getElementById("quizTitle").textContent=LANG[best].title;
+    document.getElementById("quizDesc").textContent=LANG[best].desc;
+    box.style.display="none"; res.classList.add("show");
+    return;
+  }
+  box.style.display="block"; res.classList.remove("show");
+  document.getElementById("quizBar").style.width=(quizStep/QUIZ.length*100)+"%";
+  document.getElementById("quizQ").textContent="Soal "+(quizStep+1)+" dari "+QUIZ.length+". "+QUIZ[quizStep].q;
+  var opts=document.getElementById("quizOpts");
+  opts.innerHTML="";
+  QUIZ[quizStep].opts.forEach(function(o){
+    var b=document.createElement("button");
+    b.type="button"; b.className="quiz-opt"; b.textContent=o[0];
+    b.addEventListener("click",function(){
+      quizScore[o[1]]=(quizScore[o[1]]||0)+1;
+      quizStep++; renderQuiz();
+    });
+    opts.appendChild(b);
+  });
+}
+document.getElementById("quizAgain").addEventListener("click",function(){
+  quizStep=0; quizScore={}; renderQuiz();
+});
+
+/* sentuhan harian */
+var DAILY=["Ucapkan satu pujian tulus ke pasangan hari ini, sebutkan hal spesifik yang kamu kagumi.","Buatkan minuman favorit pasangan tanpa diminta.","Tanyakan bagaimana harinya, lalu dengarkan sampai selesai tanpa memotong.","Kirim pesan singkat yang manis di tengah kesibukan pasangan.","Pijat bahu pasangan selama lima menit sambil bercerita.","Ingatkan pasangan memakai sunscreen sebelum berangkat.","Tulis catatan kecil dan selipkan di tas pasangan.","Ajak pasangan jalan sore singkat keliling lingkungan."];
+var dayIndex = Math.floor(Date.now()/86400000) % DAILY.length;
+document.getElementById("dailyTip").textContent = DAILY[dayIndex];
+
+render();
+renderQuiz();
+</script>
+</body>
+</html>
